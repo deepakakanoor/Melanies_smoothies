@@ -44,6 +44,7 @@ if ingredients_list:
 
     for option in ingredients_list:
         ingredients += option + ' '
+        st.write("https://my.smoothiefroot.com/api/fruit/"+option)
         smoothiefroot_response = requests.get("https://my.smoothiefroot.com/api/fruit/"+option) 
         sf_df= st.dataframe(smoothiefroot_response.json(),use_container_width=True)
     
