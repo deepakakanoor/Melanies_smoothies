@@ -21,7 +21,10 @@ st.write(
 #conn = st.connection("snowflake", ttl=os.getenv("SNOWFLAKE_CONNECTION_TTL"))
 #session = conn.session()
 
-session = get_active_session()
+cnx = st.connection("snowflake")
+session = cnx.session()
+
+#session = get_active_session()
 
 name_on_smoothie = st.text_input('Name on Smoothie:','')
 
